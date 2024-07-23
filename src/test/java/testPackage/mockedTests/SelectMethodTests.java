@@ -49,7 +49,7 @@ public class SelectMethodTests {
 
     @AfterMethod(alwaysRun = true)
     protected void tearDown() {
-        if (driver != null) {
+        if (driver.get() != null) {
             driver.get().quit();
         }
     }
