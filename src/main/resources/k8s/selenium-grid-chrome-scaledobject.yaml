@@ -16,3 +16,4 @@ spec:
       metadata:
         url: 'http://selenium-router.selenium-grid.svc:4444/graphql'
         browserName: 'chrome'
+# Update: 2025-10-07
